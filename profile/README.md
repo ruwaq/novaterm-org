@@ -21,21 +21,26 @@ The first terminal emulator built from the ground up for modern Android flagship
 
 ### Repositories
 
-| Repository | Description |
-|---|---|
-| [**NovaTerm**](https://github.com/nvterm/NovaTerm) | Main application &mdash; Kotlin + Compose + Rust |
-| [**novaterm-packages**](https://github.com/nvterm/novaterm-packages) | Package build system (fork of termux-packages) |
-| [**.github**](https://github.com/nvterm/.github) | Organization profile and shared templates |
+| Repository | Description | Status |
+|---|---|---|
+| [**NovaTerm**](https://github.com/nvterm/NovaTerm) | Main application &mdash; Kotlin + Compose + Rust | Active |
+| [**novaterm-packages**](https://github.com/nvterm/novaterm-packages) | Package build system (fork of termux-packages) | Active |
+| [**novaterm-api**](https://github.com/nvterm/novaterm-api) | Android device API bindings (camera, sensors, TTS) | Planned |
+| [**proot-distro**](https://github.com/nvterm/proot-distro) | Linux distribution installer (Debian, Ubuntu, Alpine) | Planned |
+| [**command-not-found**](https://github.com/nvterm/command-not-found) | Smart package suggestions for unknown commands | Planned |
 
-### Key Features
+### Why NovaTerm?
 
-- **Rust core**: VT parser (alacritty_terminal), safe PTY, JNI bridge &mdash; 177+ tests
-- **GPU rendering**: wgpu + Vulkan compute shaders, 120 FPS target
-- **AI-native**: MCP server, on-device LLM, command prediction, entity detection
-- **7 color schemes**: Gruvbox, Catppuccin, Solarized, Monokai, Nord, Dracula + hot-reload
-- **Touch-first**: Optimized for 6"+ displays, extra keys bar, swipe tabs
-- **Session persistence**: SQLite + CAS dedup + boot restore
-- **Modern Android**: minSdk 30, arm64-v8a, Vulkan 1.1+, Material 3
+Termux pioneered terminal emulation on Android. NovaTerm builds on that foundation with:
+
+- **Rust core** &mdash; VT parser (alacritty_terminal), safe PTY, JNI bridge, 177+ tests
+- **GPU rendering** &mdash; wgpu + Vulkan compute shaders, 120 FPS target
+- **AI-native** &mdash; MCP server, on-device LLM, command prediction, entity detection
+- **All-in-one** &mdash; No separate APKs for styling, boot, widget, or float
+- **7 color schemes** &mdash; Gruvbox, Catppuccin, Solarized, Monokai, Nord, Dracula + hot-reload
+- **Touch-first** &mdash; Optimized for 6"+ AMOLED, extra keys, swipe tabs, gesture navigation
+- **Session persistence** &mdash; SQLite + CAS dedup + boot restore
+- **Modern Android** &mdash; minSdk 30, arm64-v8a, Vulkan 1.1+, Material 3
 
 ### Tech Stack
 
