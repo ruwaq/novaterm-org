@@ -34,13 +34,13 @@ The first terminal emulator built from the ground up for modern Android flagship
 Termux pioneered terminal emulation on Android. NovaTerm builds on that foundation with:
 
 - **Rust core** &mdash; VT parser (alacritty_terminal), safe PTY, JNI bridge, 177+ tests
-- **GPU rendering** &mdash; wgpu + Vulkan compute shaders, 120 FPS target
+- **GPU rendering** &mdash; wgpu + Vulkan compute shaders (software fallback included)
 - **AI-native** &mdash; MCP server, on-device LLM, command prediction, entity detection
 - **All-in-one** &mdash; No separate APKs for styling, boot, widget, or float
 - **7 color schemes** &mdash; Gruvbox, Catppuccin, Solarized, Monokai, Nord, Dracula + hot-reload
-- **Touch-first** &mdash; Optimized for 6"+ AMOLED, extra keys, swipe tabs, gesture navigation
+- **Touch-first** &mdash; Adaptive UI for all screen sizes (5"–8"+), extra keys, swipe tabs
 - **Session persistence** &mdash; SQLite + CAS dedup + boot restore
-- **Modern Android** &mdash; minSdk 30, arm64-v8a, Vulkan 1.1+, Material 3
+- **All Android 11+** &mdash; Runs on any arm64 phone, budget to flagship, Material 3
 
 ### Tech Stack
 
