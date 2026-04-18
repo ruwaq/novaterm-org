@@ -1,0 +1,11 @@
+# Sub-repos have their own git
+NovaTerm/
+novaterm-packages/
+novaterm-apt-repo/
+novaterm.github.io/
+novaterm-elf-cleaner/
+nvterm-github-profile/
+novaterm-api/
+
+# OS
+.DS_Store
